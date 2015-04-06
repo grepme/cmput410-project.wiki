@@ -12,7 +12,7 @@ Information about Project Part 2 can be found [here](https://github.com/grepme/c
 ## Planning Wireframes
 Our planning wireframes can be found [here](https://github.com/grepme/cmput410-project/wiki/Planning---Wireframes)
 
-# Meeting Notes
+## Meeting Notes
 * [March 17th, 2015] (https://github.com/grepme/cmput410-project/wiki/Meeting-Notes-for-Ali-Meeting-March-17)
 * [April 2nd, 2015] (https://github.com/grepme/cmput410-project/wiki/Presentation-Practice-Notes---04-02-2015)
 
