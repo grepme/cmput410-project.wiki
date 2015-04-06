@@ -10,7 +10,7 @@
   * [API External Tests](https://github.com/grepme/cmput410-project/blob/master/tests/test_api_external.py)
   * [Profile Tests](https://github.com/grepme/cmput410-project/blob/master/user_profile/tests.py)
 * UI:
-  * [UI Planning](https://github.com/grepme/cmput410-project/blob/master/planning/Wireframes.pdf)
+  * [UI Planning](https://github.com/grepme/cmput410-project/wiki/Planning---Wireframes)
 * Web Service API & Documentation:
   * Our dedicated server is www.projecthub.ca
   * Our API can be found at: http://grepme.github.io/cmput410-project
