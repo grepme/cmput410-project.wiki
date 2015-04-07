@@ -17,4 +17,5 @@ Our planning wireframes can be found [here](https://github.com/grepme/cmput410-p
 * [April 2nd, 2015] (https://github.com/grepme/cmput410-project/wiki/Presentation-Practice-Notes---04-02-2015)
 
 ## Presentation
-* [Presentation Script] (https://github.com/grepme/cmput410-project/wiki/Final-Video-Script)
+* [Video Script] (https://github.com/grepme/cmput410-project/wiki/Final-Video-Script)
+* [Presentation Notes] (https://github.com/grepme/cmput410-project/wiki/Project-Presentation-Demo-Notes)
