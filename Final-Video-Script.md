@@ -1,7 +1,4 @@
-REquirements:
-	-Add friend/follow button on profile
-	-Upload profile picture
-	-Add username to comments
+Video can be found here: https://www.youtube.com/watch?v=Atyo5a4O8sw&feature=youtu.be
 
 Video:
 
