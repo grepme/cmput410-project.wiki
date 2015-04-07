@@ -11,15 +11,18 @@ Visibility & Stream
 7. Show that each post appears in our stream
 
 Foreign:
+
 1. Show that in all posts we have foreign users' public posts appearing
 
 Profile: 
+
 1. Show that we can go to user's profiles from their posts (and that their info is not editable)
 2. Show that we can make friend/follow requests from that page
 3. And our own from the profile option
 4. Show that we can upload a profile picture
 
 Friends: 
+
 1. Show that we display all available users by default
 2. Show that we can filter down the users
 3. Show that from search, we can send requests
@@ -28,4 +31,5 @@ Friends:
 6. Accept the request, show that we are now friends
 
 Etc. 
+
 1. Show our api link
