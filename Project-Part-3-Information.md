@@ -1,7 +1,5 @@
 # Project Part 3 Information
 
-* Code Base:
-  * TODO: list any unimplemented requirements
 * Test Cases:
   * [API Tests](https://github.com/grepme/cmput410-project/blob/master/api/tests.py)
   * [Comments Tests](https://github.com/grepme/cmput410-project/blob/master/comments/tests.py)
@@ -31,4 +29,4 @@
 * Addressing Feedback:
   * Added the list of users under the search bar by default
 * Video Demo:
-  * TODO: Link to video
+  * https://www.youtube.com/watch?v=Atyo5a4O8sw&feature=youtu.be
